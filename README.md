@@ -239,16 +239,6 @@ elif choice == "XX": toggle_module(hunter, "module_mymodule", "opt_mymodule")
 
 ---
 
-## 🤝 Katkıda Bulunma / Contributing
-
-1. Fork'la → `git fork`
-2. Branch aç → `git checkout -b feature/yeni-modul`
-3. Commit'le → `git commit -m "feat: yeni modül eklendi"`
-4. Push et → `git push origin feature/yeni-modul`
-5. Pull Request gönder
-
----
-
 ## 📄 Lisans / License
 
 [MIT License](LICENSE) — Özgürce kullanabilir, değiştirebilir ve dağıtabilirsiniz.
