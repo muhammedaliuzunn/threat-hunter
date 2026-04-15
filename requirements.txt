@@ -1,0 +1,8 @@
+# ThreatHunter — Gerekli Kütüphaneler / Required Libraries
+# Kurulum: pip install -r requirements.txt
+
+scapy>=2.5.0       # Ağ paketi yakalama / Network packet capture
+colorama>=0.4.6    # Renkli terminal çıktısı / Colored terminal output
+
+# İsteğe bağlı / Optional:
+# requests>=2.31.0   # Coğrafi IP sorgusu (geo-lookup) — pip install requests
