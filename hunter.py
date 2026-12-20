@@ -195,7 +195,7 @@ LANG: dict[str, dict[str, str]] = {
         "alert_icmp":     "ICMP Flood (Ping Seli)",
         "alert_http":     "HTTP Brute Force",
         "alert_dns":      "DNS Tuneli",
-        "banned_msg":     "[!] IPS --> {} guvlik duvarina eklendi!",
+        "banned_msg":     "[!] IPS --> {} guvenlik duvarina eklendi!",
         # Oturum özeti
         "sum_title":      "OTURUM OZETI",
         "sum_duration":   "Sure",
